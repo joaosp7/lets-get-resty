@@ -10,6 +10,7 @@ fn main() {
 
     println!("This is the input initially: {input} ");
 
+    input.clear();
     io::stdin()
         .read_line(&mut input)
         .expect("Something went wrong...");
