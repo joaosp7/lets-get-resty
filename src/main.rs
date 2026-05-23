@@ -1,0 +1,18 @@
+use std::io;
+
+
+fn main() {
+    println!("Hello, world!");
+
+    println!("This will output your input");
+
+    let mut input = String::new();
+
+    println!("This is the input initially: {input} ");
+
+    io::stdin()
+        .read_line(&mut input)
+        .expect("Something went wrong...");
+
+    println!("This is input's new value: {input} ");
+}
