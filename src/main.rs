@@ -6,7 +6,7 @@ fn main() {
 
     println!("This will output your input");
 
-    let mut input = String::new();
+    let mut input = String::from("this string is acctually empty...");
 
     println!("This is the input initially: {input} ");
 
